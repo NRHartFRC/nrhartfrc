@@ -20,4 +20,4 @@
 - &nbsp; View my [personal website](https://nrhartfrc.github.io/personalwebsite/)
 - &nbsp; View my [online resume](https://nrhartfrc.github.io/resume/)
 
-<img src="https://raw.githubusercontent.com/NRHartFRC/web3-token-exchange/main/src/assets/manuka.png" alt="Manuka" width="100">
+<img src="https://raw.githubusercontent.com/NRHartFRC/nrhartfrc/main/logos/manuka.png" alt="Manuka" width="100">

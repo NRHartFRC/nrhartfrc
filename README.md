@@ -10,12 +10,20 @@
 <code><img height="25" src="https://raw.githubusercontent.com/NRHartFRC/nrhartfrc/main/logos/hardhatlogo.png"></code>
 <code><img height="25" src="https://raw.githubusercontent.com/NRHartFRC/nrhartfrc/main/logos/html.png"></code>
 <code><img height="25" src="https://raw.githubusercontent.com/NRHartFRC/nrhartfrc/main/logos/css.png"></code>
+
 <code><img height="25" src="https://raw.githubusercontent.com/NRHartFRC/nrhartfrc/main/logos/javascript.png"></code>
 <code><img height="25" src="https://raw.githubusercontent.com/NRHartFRC/nrhartfrc/main/logos/nodejs.png"></code>
 <code><img height="25" src="https://raw.githubusercontent.com/NRHartFRC/nrhartfrc/main/logos/react.png"></code>
 <code><img height="25" src="https://raw.githubusercontent.com/NRHartFRC/nrhartfrc/main/logos/labview.png"></code>
 <code><img height="25" src="https://raw.githubusercontent.com/NRHartFRC/nrhartfrc/main/logos/burp.png"></code>
 <code><img height="25" src="https://raw.githubusercontent.com/NRHartFRC/nrhartfrc/main/logos/linux.png"></code>
+
+<code><img height="25" src="https://raw.githubusercontent.com/NRHartFRC/nrhartfrc/main/logos/altium.png"></code>
+<code><img height="25" src="https://raw.githubusercontent.com/NRHartFRC/nrhartfrc/main/logos/kicad.png"></code>
+<code><img height="25" src="https://raw.githubusercontent.com/NRHartFRC/nrhartfrc/main/logos/ltspice.png"></code>
+<code><img height="25" src="https://raw.githubusercontent.com/NRHartFRC/nrhartfrc/main/logos/mplabxide.png"></code>
+<code><img height="25" src="https://raw.githubusercontent.com/NRHartFRC/nrhartfrc/main/logos/ptc-creo.jpg"></code>
+<code><img height="25" src="https://raw.githubusercontent.com/NRHartFRC/nrhartfrc/main/logos/ticcs.png"></code>
 
 - &nbsp; View my [personal website](https://nrhartfrc.github.io/personalwebsite/)
 - &nbsp; View my [online resume](https://nrhartfrc.github.io/resume/)
